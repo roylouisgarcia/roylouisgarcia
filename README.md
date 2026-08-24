@@ -5,17 +5,17 @@
 
 - 👨‍💻 A list of my completed MOOC certificates/courses and the projects I created are available at [https://roy.deliberatelearners.com](https://roy.deliberatelearners.com/)
 
-- 📝 I have a cybersecurity blog on [https://blog.deliberatecybersecurity.com/](https://blog.deliberatecybersecurity.com/) and a personal, fun blog @ [https://nostradmsx.com](https://nostradmsx.com)
+- 📝 I have a cybersecurity blog on [https://deliberatecybersecurity.com/](https://deliberatecybersecurity.com/) and a personal, fun blog @ [https://nostradmsx.com](https://nostradmsx.com)
 
 - 💬 Ask me about **Tech, Learning, MOOCs, Radiohead, Linux, Bash, Python, Computer Security, **
 
-- 📫 Visit [DMSecurityX.com](https://dmsecurityx.com/)
+- 📫 Visit [DMSecurityX.com](https://dmsecurityx.com/) and [https://deliberatelydeliberate.com](https://deliberatelydeliberate.com)
 
 - ⚡ Fun fact **I love Radiohead** and creating my own music. You can hear samples of my compositions [Recordedbliss.com](https://wwww.recordedbliss.com)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/dmsecurityx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="roydevlouis" height="30" width="40" /></a>
+<a href="https://twitter.com/nostradmsx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="roydevlouis" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/roylouisgarcia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="roylouisgarcia" height="30" width="40" /></a>
 </p>
 
