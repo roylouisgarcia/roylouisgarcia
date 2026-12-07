@@ -1,7 +1,7 @@
 # Hi, I'm Roy Louis Garcia
 
 **I build security-first tools and write the notes behind them.**
-Full-stack developer and founder of [Deliberately Deliberate](https://deliberatelydeliberate.com), based in Salinas, California.
+Full-stack developer and founder of [Deliberately Deliberate](https://deliberatelydeliberate.com), based in California.
 
 I keep systems simple, test core assumptions, and build software that fails safely. Most of what I ship is solo work: product concept, front and back end, security architecture, SEO, and the writing that explains it.
 
