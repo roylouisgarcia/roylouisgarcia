@@ -5,7 +5,7 @@ Full-stack developer and founder of [Deliberately Deliberate](https://deliberate
 
 I keep systems simple, test core assumptions, and build software that fails safely. Most of what I ship is solo work: product concept, front and back end, security architecture, SEO, and the writing that explains it.
 
-🌐 **Portfolio:** [roy.deliberatelearners.com](https://roy.deliberatelearners.com) &nbsp;·&nbsp; 📝 **Blog:** [nostradmsx.com](https://nostradmsx.com) &nbsp;·&nbsp; 💼 **LinkedIn:** [in/roylouisgarcia](https://www.linkedin.com/in/roylouisgarcia)
+🌐 **Portfolio:** [roy.deliberatelearners.com](https://roy.deliberatelearners.com) &nbsp;·&nbsp; 📝 **Blog:** [nostradmsx.com](https://nostradmsx.com) &nbsp;·&nbsp; 💼 **LinkedIn:** [in/roylouisgarcia](https://www.linkedin.com/in/roylouisgarcia) &nbsp;·&nbsp; 𝕏 **X:** [@nostradmsx](https://x.com/nostradmsx)
 
 ---
 
