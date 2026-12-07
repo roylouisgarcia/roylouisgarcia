@@ -1,24 +1,62 @@
-<h1 align="center">Hi 👋, I'm Roy Louis Garcia</h1>
-<h3 align="center">A deliberate learner, security advocate, and a developer</h3>
+# Hi, I'm Roy Louis Garcia
 
-- 🌱 My repos and projects involve: **Deep Learning/ML/AI, Lean/Agile/DevOps, AWS, Google and IBM Cloud Computing, etc.**
+**I build security-first tools and write the notes behind them.**
+Full-stack developer and founder of [Deliberately Deliberate](https://deliberatelydeliberate.com), based in Salinas, California.
 
-- 👨‍💻 A list of my completed MOOC certificates/courses and the projects I created are available at [https://roy.deliberatelearners.com](https://roy.deliberatelearners.com/)
+I keep systems simple, test core assumptions, and build software that fails safely. Most of what I ship is solo work: product concept, front and back end, security architecture, SEO, and the writing that explains it.
 
-- 📝 I have a cybersecurity blog on [https://deliberatecybersecurity.com/](https://deliberatecybersecurity.com/) and a personal, fun blog @ [https://nostradmsx.com](https://nostradmsx.com)
+🌐 **Portfolio:** [roy.deliberatelearners.com](https://roy.deliberatelearners.com) &nbsp;·&nbsp; 📝 **Blog:** [nostradmsx.com](https://nostradmsx.com) &nbsp;·&nbsp; 💼 **LinkedIn:** [in/roylouisgarcia](https://www.linkedin.com/in/roylouisgarcia)
 
-- 💬 Ask me about **Tech, Learning, MOOCs, Radiohead, Linux, Bash, Python, Computer Security, **
+---
 
-- 📫 Visit [DMSecurityX.com](https://dmsecurityx.com/) and [https://deliberatelydeliberate.com](https://deliberatelydeliberate.com)
+### What I'm building
 
-- ⚡ Fun fact **I love Radiohead** and creating my own music. You can hear samples of my compositions [Recordedbliss.com](https://wwww.recordedbliss.com)
+| Product | What it does | Stack |
+|---|---|---|
+| [**Digitally**](https://mydigitally.app) | A vault to document, protect and pass on your digital assets: subscriptions, domains, channels, accounts | Next.js · TypeScript · Supabase (RLS) · Vercel |
+| [**Circal**](https://trycircal.app) | An energy-aware calendar that color-codes your day by predicted focus, with Google Calendar sync | Next.js · NextAuth · Prisma · Supabase · Tailwind |
+| [**DMSecurityX**](https://dmsecurityx.com) | Plain-language security guidance for small businesses and creators | Security-first static site |
+| [**Deliberate Learners**](https://deliberatelearners.com) | Tools for self-directed learners. The first one, *Watch and Recall*, makes you practice for as long as you spent watching | Vanilla JS · Web APIs, no framework |
+| [**Deliberate Digital Legacy**](https://deliberate-digital-legacy.com) | Helping people secure and pass on their digital lives on purpose | Hand-coded HTML · CSS Grid, no JS |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/nostradmsx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="roydevlouis" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/roylouisgarcia" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="roylouisgarcia" height="30" width="40" /></a>
-</p>
+### Open source here
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jekyllrb.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jekyllrb/jekyllrb-icon.svg" alt="jekyll" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+- [**rhythmbrownbox**](https://github.com/roylouisgarcia/rhythmbrownbox): a browser drum machine rebuilt across three versions as an engineering-rigor exercise. ES modules, Vite, Vitest, Web Audio API, Web Worker, zero runtime dependencies. [Play it](https://roylouisgarcia.github.io/rhythmbrownbox/) · [read the rebuild story](https://nostradmsx.com/rhythmbox-rebuilt/)
+- [**courses**](https://github.com/roylouisgarcia/courses): an interactive slideshow of my certificates from IBM, Google, Meta, Stanford, DeepLearning.AI and others. [View it](https://roylouisgarcia.github.io/courses/)
+- [**videopitchshifter**](https://github.com/roylouisgarcia/videopitchshifter): a Python and Tkinter GUI that shifts the pitch of a video's audio with FFmpeg
+- [**python4windowsapi**](https://github.com/roylouisgarcia/python4windowsapi): Python scripts that call the Windows API directly through DLLs and handles
+- [**flames**](https://github.com/roylouisgarcia/flames): the FLAMES name game in HTML, CSS and JavaScript, ported across several languages
 
+### Writing
+
+- **[nostradmsx.com](https://nostradmsx.com)**: half build log, half field notes. Recent posts:
+  - [Talk to Claude Code and hear it answer](https://nostradmsx.com/talk-to-claude-code-voice-in-voice-out/): voice in, voice out in a Linux terminal
+  - [A tour of my self-hosted Jellyfin server](https://nostradmsx.com/self-hosted-jellyfin-server-tour/)
+  - [A private home security camera system with no cloud and no subscription](https://nostradmsx.com/how-to-build-a-private-home-security-camera-system/)
+  - [Moving 46,000 notes from CherryTree to a self-hosted Joplin server](https://nostradmsx.com/workflow-migrate-all-cherrytree-notes-to-joplin-server-part-1/)
+- **[Deliberate Cybersecurity](https://deliberatecybersecurity.com)**: practical security writing for developers and small businesses, such as [Deliberate Data Hygiene](https://deliberatecybersecurity.com/deliberate-data-hygiene/) (how to stop leaking sensitive data to AI assistants) and [Defense in Depth](https://deliberatecybersecurity.com/defense-in-depth-building-layered-security-for-business-and-personal-protection/)
+
+### Toolbox
+
+| Area | Tools |
+|---|---|
+| **Modern web** | Next.js (App Router, Server Components), React, TypeScript, Zod, Tailwind |
+| **Backend and data** | Supabase (Postgres, Auth, Storage, Row-Level Security), Prisma, PostgreSQL, Redis, SQLite |
+| **Security** | IAM / RBAC, Zero Trust, OWASP Top 10, Azure Sentinel, Entra ID, Defender for Endpoint, Elastic Stack (SIEM), Kali Linux, NIST 800-61 incident response |
+| **Cloud and infra** | Vercel, Microsoft Azure, AWS, Docker, Kubernetes, Terraform, Nginx, Linux and Windows Server |
+| **Languages** | TypeScript / JavaScript, Python, Bash, PHP, Java, Ruby |
+| **Practices** | BDD / TDD, CI, WCAG accessibility, technical SEO, zero-dependency builds |
+
+### Background
+
+- **2020 to now:** Founder and builder, Deliberately Deliberate
+- **2016 to 2021:** IT consultant at DMSX Solutions, building web storefronts, mobile apps and social media strategies for local businesses, then training each client to run them
+- **2010 to 2013:** Web solutions manager at Redbox Web Development in Los Angeles, building e-commerce and live-streaming sites
+- **2008 to 2010:** Founder of NostradmsX Designs in Calgary, building Joomla and Drupal sites for local businesses
+- **Education:** Hartnell College, CSU Monterey Bay and Capella University, plus a long list of MOOCs. Learning is perpetual.
+
+### Off the clock
+
+I love Radiohead and make my own music at [Recorded Bliss](https://recordedbliss.com). I also keep a [Radiohead tribute page](https://roylouisgarcia.github.io/radioheadtribute/) and self-host whatever I can at home.
+
+> *"We shape our tools and afterwards our tools shape us."* — Marshall McLuhan
