@@ -35,6 +35,7 @@ I keep systems simple, test core assumptions, and build software that fails safe
   - [A private home security camera system with no cloud and no subscription](https://nostradmsx.com/how-to-build-a-private-home-security-camera-system/)
   - [Moving 46,000 notes from CherryTree to a self-hosted Joplin server](https://nostradmsx.com/workflow-migrate-all-cherrytree-notes-to-joplin-server-part-1/)
 - **[Deliberate Cybersecurity](https://deliberatecybersecurity.com)**: practical security writing for developers and small businesses, such as [Deliberate Data Hygiene](https://deliberatecybersecurity.com/deliberate-data-hygiene/) (how to stop leaking sensitive data to AI assistants) and [Defense in Depth](https://deliberatecybersecurity.com/defense-in-depth-building-layered-security-for-business-and-personal-protection/)
+- **[YouTube: @deliberatelydeliberate](https://www.youtube.com/@deliberatelydeliberate)**: the Deliberately Deliberate channel
 
 ### Toolbox
 
